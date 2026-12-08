@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>ASSAKB FINANCIAL</title>
-<script src="https://tailwindcss.com"></script>
+<script src="https://cdn.tailwindcss.com"></script>
 <script>
   tailwind.config = {
     darkMode: 'class',
@@ -26,8 +26,8 @@ width: 100%;
 }
 </style>
 </head>
-<body class="bg-gray-50 text-gray-900 dark:bg-gray-950 dark:text-gray-100 transition-colors duration-300">
-<div class="bg-amber-800 dark:bg-amber-950 text-white py-2 marquee-container">
+<body class="bg-gray-50 dark:bg-gray-950 text-gray-900 dark:text-gray-100 transition-colors duration-300">
+<div class="bg-amber-800 text-white py-2 marquee-container">
 <div class="animate-scroll font-semibold text-sm">
 ⚠️ ATTENTION : Le site est en cours de création. | موقع قيد الإنشاء.
 </div>
@@ -47,19 +47,14 @@ width: 100%;
 <a href="#" class="hover:text-amber-600 dark:hover:text-amber-400 transition-colors">Contact</a>
 </nav>
 <div class="flex items-center space-x-4">
-<button id="theme-toggle" type="button" class="p-2 border border-gray-300 dark:border-gray-700 rounded-full hover:bg-gray-100 dark:hover:bg-gray-800 transition-colors" aria-label="Changer le thème">
-  <svg id="theme-toggle-light-icon" class="hidden w-4 h-4 text-amber-400" fill="currentColor" viewBox="0 0 20 20">
-    <path d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 000 2h1z"></path>
-  </svg>
-  <svg id="theme-toggle-dark-icon" class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
-    <path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path>
-  </svg>
+<button id="theme-toggle" aria-label="Changer le thème" class="p-2 border border-gray-300 dark:border-gray-700 rounded-full text-sm hover:bg-gray-100 dark:hover:bg-gray-800 transition-colors">
+  <span id="theme-icon">🌙</span>
 </button>
 <button class="px-3 py-1 border border-gray-300 dark:border-gray-700 rounded-full text-xs font-bold hover:bg-gray-100 dark:hover:bg-gray-800 transition-colors">
 AR / FR
 </button>
 <div class="space-x-2">
-<a href="#" class="px-4 py-2 text-sm font-semibold text-amber-900 dark:text-amber-500 hover:underline">Connexion</a>
+<a href="#" class="px-4 py-2 text-sm font-semibold text-amber-900 dark:text-amber-400 hover:underline">Connexion</a>
 <a href="#" class="px-4 py-2 text-sm font-semibold bg-amber-900 dark:bg-amber-700 text-white rounded-lg hover:bg-amber-800 dark:hover:bg-amber-600 transition-all">Créer un compte</a>
 </div>
 </div>
@@ -71,60 +66,58 @@ AR / FR
 <h1 class="text-4xl sm:text-5xl font-extrabold tracking-tight mb-4">
 Partenaire de confiance pour la croissance de vos projets.
 </h1>
-<p class="text-lg text-gray-600 dark:text-gray-400 max-w-2xl mx-auto">
+<p class="text-lg text-gray-600 dark:text-gray-300 max-w-2xl mx-auto">
 Des solutions financières sur mesure pour propulser votre entreprise vers le sommet.
 </p>
 </div>
 <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
 <div class="bg-white dark:bg-gray-900 rounded-2xl p-6 shadow-xl border border-gray-100 dark:border-gray-800 transition-colors duration-300">
-<div class="w-12 h-12 bg-amber-50 dark:bg-amber-950/60 text-amber-900 dark:text-amber-400 rounded-xl flex items-center justify-center mb-4 text-2xl">🏢</div>
+<div class="w-12 h-12 bg-amber-50 dark:bg-amber-950/50 text-amber-900 dark:text-amber-400 rounded-xl flex items-center justify-center mb-4 text-2xl">🏢</div>
 <h3 class="text-xl font-bold mb-2">Domiciliation</h3>
 <p class="text-gray-500 dark:text-gray-400 text-sm mb-4">Siège social et adresse prestigieuse.</p>
 </div>
 <div class="bg-white dark:bg-gray-900 rounded-2xl p-6 shadow-xl border border-gray-100 dark:border-gray-800 transition-colors duration-300">
-<div class="w-12 h-12 bg-amber-50 dark:bg-amber-950/60 text-amber-900 dark:text-amber-400 rounded-xl flex items-center justify-center mb-4 text-2xl">📊</div>
+<div class="w-12 h-12 bg-amber-50 dark:bg-amber-950/50 text-amber-900 dark:text-amber-400 rounded-xl flex items-center justify-center mb-4 text-2xl">📊</div>
 <h3 class="text-xl font-bold mb-2">Comptabilité</h3>
 <p class="text-gray-500 dark:text-gray-400 text-sm mb-4">Tenue de comptes rigoureuse.</p>
 </div>
 <div class="bg-white dark:bg-gray-900 rounded-2xl p-6 shadow-xl border border-gray-100 dark:border-gray-800 transition-colors duration-300">
-<div class="w-12 h-12 bg-amber-50 dark:bg-amber-950/60 text-amber-900 dark:text-amber-400 rounded-xl flex items-center justify-center mb-4 text-2xl">🤝</div>
+<div class="w-12 h-12 bg-amber-50 dark:bg-amber-950/50 text-amber-900 dark:text-amber-400 rounded-xl flex items-center justify-center mb-4 text-2xl">🤝</div>
 <h3 class="text-xl font-bold mb-2">Création d’entreprises</h3>
 <p class="text-gray-500 dark:text-gray-400 text-sm mb-4">Accompagnement complet.</p>
 </div>
 <div class="bg-white dark:bg-gray-900 rounded-2xl p-6 shadow-xl border border-gray-100 dark:border-gray-800 transition-colors duration-300">
-<div class="w-12 h-12 bg-amber-50 dark:bg-amber-950/60 text-amber-900 dark:text-amber-400 rounded-xl flex items-center justify-center mb-4 text-2xl">📈</div>
+<div class="w-12 h-12 bg-amber-50 dark:bg-amber-950/50 text-amber-900 dark:text-amber-400 rounded-xl flex items-center justify-center mb-4 text-2xl">📈</div>
 <h3 class="text-xl font-bold mb-2">Gestion Stratégique</h3>
 <p class="text-gray-500 dark:text-gray-400 text-sm mb-4">Optimisation de performance.</p>
 </div>
 </div>
 </main>
-<script>
-  const themeToggleBtn = document.getElementById('theme-toggle');
-  const darkIcon = document.getElementById('theme-toggle-dark-icon');
-  const lightIcon = document.getElementById('theme-toggle-light-icon');
 
-  // Mode clair par défaut, sauf si l'utilisateur a déjà choisi 'dark'
-  if (localStorage.getItem('color-theme') === 'dark') {
-    document.documentElement.classList.add('dark');
-    lightIcon.classList.remove('hidden');
-    darkIcon.classList.add('hidden');
-  } else {
-    document.documentElement.classList.remove('dark');
-    darkIcon.classList.remove('hidden');
-    lightIcon.classList.add('hidden');
+<script>
+  const themeToggle = document.getElementById('theme-toggle');
+  const themeIcon = document.getElementById('theme-icon');
+  const html = document.documentElement;
+
+  if (localStorage.getItem('theme') === 'dark' || (!('theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+    html.classList.add('dark');
+    themeIcon.textContent = '☀️';
   }
 
-  themeToggleBtn.addEventListener('click', function() {
-    darkIcon.classList.toggle('hidden');
-    lightIcon.classList.toggle('hidden');
-
-    if (document.documentElement.classList.contains('dark')) {
-      document.documentElement.classList.remove('dark');
-      localStorage.setItem('color-theme', 'light');
+  themeToggle.addEventListener('click', () => {
+    html.classList.toggle('dark');
+    if (html.classList.contains('dark')) {
+      localStorage.setItem('theme', 'dark');
+      themeIcon.textContent = '☀️';
     } else {
-      document.documentElement.classList.add('dark');
-      localStorage.setItem('color-theme', 'dark');
+      localStorage.setItem('theme', 'light');
+      themeIcon.textContent = '🌙';
     }
+  });
+</script>
+</body>
+</html>
+
   });
 </script>
 </body>
