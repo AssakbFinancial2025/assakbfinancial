@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="fr" dir="ltr">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -28,34 +28,34 @@ width: 100%;
 </head>
 <body class="bg-gray-50 dark:bg-gray-950 text-gray-900 dark:text-gray-100 transition-colors duration-300">
 <div class="bg-amber-800 text-white py-2 marquee-container">
-<div class="animate-scroll font-semibold text-sm">
+<div class="animate-scroll font-semibold text-sm" data-i18n="banner">
 ⚠️ ATTENTION : Le site est en cours de création. | موقع قيد الإنشاء.
 </div>
 </div>
 <header class="border-b border-gray-200 dark:border-gray-800 bg-white/80 dark:bg-gray-900/80 backdrop-blur-md sticky top-0 z-50 transition-colors duration-300">
 <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
 <div class="flex justify-between items-center py-4">
-<div class="flex items-center space-x-3">
+<div class="flex items-center space-x-3 rtl:space-x-reverse">
 <img src="logo Assakb.jpg" alt="Logo" class="w-64 h-auto object-contain">
 <span class="text-xl font-bold tracking-wider text-amber-900 dark:text-amber-500"></span>
 <span class="block text-xs text-gray-500 dark:text-gray-400 font-semibold tracking-widest uppercase"></span>
 </div>
-<nav class="hidden md:flex space-x-8 font-medium">
-<a href="#" class="hover:text-amber-600 dark:hover:text-amber-400 transition-colors">Services</a>
-<a href="#" class="hover:text-amber-600 dark:hover:text-amber-400 transition-colors">À propos</a>
-<a href="#" class="hover:text-amber-600 dark:hover:text-amber-400 transition-colors">Blog</a>
-<a href="#" class="hover:text-amber-600 dark:hover:text-amber-400 transition-colors">Contact</a>
+<nav class="hidden md:flex space-x-8 rtl:space-x-reverse font-medium">
+<a href="#" class="hover:text-amber-600 dark:hover:text-amber-400 transition-colors" data-i18n="nav_services">Services</a>
+<a href="#" class="hover:text-amber-600 dark:hover:text-amber-400 transition-colors" data-i18n="nav_about">À propos</a>
+<a href="#" class="hover:text-amber-600 dark:hover:text-amber-400 transition-colors" data-i18n="nav_blog">Blog</a>
+<a href="#" class="hover:text-amber-600 dark:hover:text-amber-400 transition-colors" data-i18n="nav_contact">Contact</a>
 </nav>
-<div class="flex items-center space-x-4">
+<div class="flex items-center space-x-4 rtl:space-x-reverse">
 <button id="theme-toggle" aria-label="Changer le thème" class="p-2 border border-gray-300 dark:border-gray-700 rounded-full text-sm hover:bg-gray-100 dark:hover:bg-gray-800 transition-colors">
   <span id="theme-icon">🌙</span>
 </button>
-<button class="px-3 py-1 border border-gray-300 dark:border-gray-700 rounded-full text-xs font-bold hover:bg-gray-100 dark:hover:bg-gray-800 transition-colors">
+<button id="lang-toggle" class="px-3 py-1 border border-gray-300 dark:border-gray-700 rounded-full text-xs font-bold hover:bg-gray-100 dark:hover:bg-gray-800 transition-colors">
 AR / FR
 </button>
-<div class="space-x-2">
-<a href="#" class="px-4 py-2 text-sm font-semibold text-amber-900 dark:text-amber-400 hover:underline">Connexion</a>
-<a href="#" class="px-4 py-2 text-sm font-semibold bg-amber-900 dark:bg-amber-700 text-white rounded-lg hover:bg-amber-800 dark:hover:bg-amber-600 transition-all">Créer un compte</a>
+<div class="space-x-2 rtl:space-x-reverse">
+<a href="#" class="px-4 py-2 text-sm font-semibold text-amber-900 dark:text-amber-400 hover:underline" data-i18n="login">Connexion</a>
+<a href="#" class="px-4 py-2 text-sm font-semibold bg-amber-900 dark:bg-amber-700 text-white rounded-lg hover:bg-amber-800 dark:hover:bg-amber-600 transition-all" data-i18n="signup">Créer un compte</a>
 </div>
 </div>
 </div>
@@ -63,33 +63,33 @@ AR / FR
 </header>
 <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
 <div class="text-center mb-16">
-<h1 class="text-4xl sm:text-5xl font-extrabold tracking-tight mb-4">
+<h1 class="text-4xl sm:text-5xl font-extrabold tracking-tight mb-4" data-i18n="hero_title">
 Partenaire de confiance pour la croissance de vos projets.
 </h1>
-<p class="text-lg text-gray-600 dark:text-gray-300 max-w-2xl mx-auto">
+<p class="text-lg text-gray-600 dark:text-gray-300 max-w-2xl mx-auto" data-i18n="hero_subtitle">
 Des solutions financières sur mesure pour propulser votre entreprise vers le sommet.
 </p>
 </div>
 <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
 <div class="bg-white dark:bg-gray-900 rounded-2xl p-6 shadow-xl border border-gray-100 dark:border-gray-800 transition-colors duration-300">
 <div class="w-12 h-12 bg-amber-50 dark:bg-amber-950/50 text-amber-900 dark:text-amber-400 rounded-xl flex items-center justify-center mb-4 text-2xl">🏢</div>
-<h3 class="text-xl font-bold mb-2">Domiciliation</h3>
-<p class="text-gray-500 dark:text-gray-400 text-sm mb-4">Siège social et adresse prestigieuse.</p>
+<h3 class="text-xl font-bold mb-2" data-i18n="card1_title">Domiciliation</h3>
+<p class="text-gray-500 dark:text-gray-400 text-sm mb-4" data-i18n="card1_desc">Siège social et adresse prestigieuse.</p>
 </div>
 <div class="bg-white dark:bg-gray-900 rounded-2xl p-6 shadow-xl border border-gray-100 dark:border-gray-800 transition-colors duration-300">
 <div class="w-12 h-12 bg-amber-50 dark:bg-amber-950/50 text-amber-900 dark:text-amber-400 rounded-xl flex items-center justify-center mb-4 text-2xl">📊</div>
-<h3 class="text-xl font-bold mb-2">Comptabilité</h3>
-<p class="text-gray-500 dark:text-gray-400 text-sm mb-4">Tenue de comptes rigoureuse.</p>
+<h3 class="text-xl font-bold mb-2" data-i18n="card2_title">Comptabilité</h3>
+<p class="text-gray-500 dark:text-gray-400 text-sm mb-4" data-i18n="card2_desc">Tenue de comptes rigoureuse.</p>
 </div>
 <div class="bg-white dark:bg-gray-900 rounded-2xl p-6 shadow-xl border border-gray-100 dark:border-gray-800 transition-colors duration-300">
 <div class="w-12 h-12 bg-amber-50 dark:bg-amber-950/50 text-amber-900 dark:text-amber-400 rounded-xl flex items-center justify-center mb-4 text-2xl">🤝</div>
-<h3 class="text-xl font-bold mb-2">Création d’entreprises</h3>
-<p class="text-gray-500 dark:text-gray-400 text-sm mb-4">Accompagnement complet.</p>
+<h3 class="text-xl font-bold mb-2" data-i18n="card3_title">Création d’entreprises</h3>
+<p class="text-gray-500 dark:text-gray-400 text-sm mb-4" data-i18n="card3_desc">Accompagnement complet.</p>
 </div>
 <div class="bg-white dark:bg-gray-900 rounded-2xl p-6 shadow-xl border border-gray-100 dark:border-gray-800 transition-colors duration-300">
 <div class="w-12 h-12 bg-amber-50 dark:bg-amber-950/50 text-amber-900 dark:text-amber-400 rounded-xl flex items-center justify-center mb-4 text-2xl">📈</div>
-<h3 class="text-xl font-bold mb-2">Gestion Stratégique</h3>
-<p class="text-gray-500 dark:text-gray-400 text-sm mb-4">Optimisation de performance.</p>
+<h3 class="text-xl font-bold mb-2" data-i18n="card4_title">Gestion Stratégique</h3>
+<p class="text-gray-500 dark:text-gray-400 text-sm mb-4" data-i18n="card4_desc">Optimisation de performance.</p>
 </div>
 </div>
 </main>
@@ -114,10 +114,70 @@ Des solutions financières sur mesure pour propulser votre entreprise vers le so
       themeIcon.textContent = '🌙';
     }
   });
-</script>
-</body>
-</html>
 
+  // Traduction AR / FR
+  const translations = {
+    fr: {
+      banner: "⚠️ ATTENTION : Le site est en cours de création. | موقع قيد الإنشاء.",
+      nav_services: "Services",
+      nav_about: "À propos",
+      nav_blog: "Blog",
+      nav_contact: "Contact",
+      login: "Connexion",
+      signup: "Créer un compte",
+      hero_title: "Partenaire de confiance pour la croissance de vos projets.",
+      hero_subtitle: "Des solutions financières sur mesure pour propulser votre entreprise vers le sommet.",
+      card1_title: "Domiciliation",
+      card1_desc: "Siège social et adresse prestigieuse.",
+      card2_title: "Comptabilité",
+      card2_desc: "Tenue de comptes rigoureuse.",
+      card3_title: "Création d’entreprises",
+      card3_desc: "Accompagnement complet.",
+      card4_title: "Gestion Stratégique",
+      card4_desc: "Optimisation de performance."
+    },
+    ar: {
+      banner: "⚠️ تنبيه: الموقع قيد الإنشاء. | Le site est en cours de création.",
+      nav_services: "خدماتنا",
+      nav_about: "من نحن",
+      nav_blog: "المدونة",
+      nav_contact: "اتصل بنا",
+      login: "تسجيل الدخول",
+      signup: "إنشاء حساب",
+      hero_title: "شريككم الموثوق لنمو وتطوير مشاريعكم.",
+      hero_subtitle: "حلول مالية مصممة خصيصاً لدفع شركتكم نحو القمة.",
+      card1_title: "توطين الشركات",
+      card1_desc: "مقر اجتماعي وعنوان تجاري مرموق.",
+      card2_title: "المحاسبة",
+      card2_desc: "مسك دقيق ومنتظم للحسابات.",
+      card3_title: "تأسيس الشركات",
+      card3_desc: "مواكبة شاملة في جميع المراحل.",
+      card4_title: "التدبير الاستراتيجي",
+      card4_desc: "تحسين الأداء وتطوير الأعمال."
+    }
+  };
+
+  const langToggle = document.getElementById('lang-toggle');
+  let currentLang = localStorage.getItem('lang') || 'fr';
+
+  function setLanguage(lang) {
+    currentLang = lang;
+    localStorage.setItem('lang', lang);
+    html.setAttribute('lang', lang);
+    html.setAttribute('dir', lang === 'ar' ? 'rtl' : 'ltr');
+
+    document.querySelectorAll('[data-i18n]').forEach(el => {
+      const key = el.getAttribute('data-i18n');
+      if (translations[lang][key]) {
+        el.textContent = translations[lang][key];
+      }
+    });
+  }
+
+  setLanguage(currentLang);
+
+  langToggle.addEventListener('click', () => {
+    setLanguage(currentLang === 'fr' ? 'ar' : 'fr');
   });
 </script>
 </body>
