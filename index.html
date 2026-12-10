@@ -6,9 +6,9 @@
 <title>ASSAKB FINANCIAL</title>
 <script src="https://cdn.tailwindcss.com"></script>
 <script>
-  tailwind.config = {
-    darkMode: 'class',
-  }
+tailwind.config = {
+darkMode: 'class',
+}
 </script>
 <style>
 @keyframes scroll {
@@ -48,7 +48,7 @@ width: 100%;
 </nav>
 <div class="flex items-center space-x-4 rtl:space-x-reverse">
 <button id="theme-toggle" aria-label="Changer le thème" class="p-2 border border-gray-300 dark:border-gray-700 rounded-full text-sm hover:bg-gray-100 dark:hover:bg-gray-800 transition-colors">
-  <span id="theme-icon">🌙</span>
+<span id="theme-icon">🌙</span>
 </button>
 <button id="lang-toggle" class="px-3 py-1 border border-gray-300 dark:border-gray-700 rounded-full text-xs font-bold hover:bg-gray-100 dark:hover:bg-gray-800 transition-colors">
 AR / FR
@@ -93,92 +93,83 @@ Des solutions financières sur mesure pour propulser votre entreprise vers le so
 </div>
 </div>
 </main>
-
-<script>
-  const themeToggle = document.getElementById('theme-toggle');
-  const themeIcon = document.getElementById('theme-icon');
-  const html = document.documentElement;
-
-  if (localStorage.getItem('theme') === 'dark' || (!('theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
-    html.classList.add('dark');
-    themeIcon.textContent = '☀️';
-  }
-
-  themeToggle.addEventListener('click', () => {
-    html.classList.toggle('dark');
-    if (html.classList.contains('dark')) {
-      localStorage.setItem('theme', 'dark');
-      themeIcon.textContent = '☀️';
-    } else {
-      localStorage.setItem('theme', 'light');
-      themeIcon.textContent = '🌙';
-    }
-  });
-
-  // Traduction AR / FR
-  const translations = {
-    fr: {
-      banner: "⚠️ ATTENTION : Le site est en cours de création. | موقع قيد الإنشاء.",
-      nav_services: "Services",
-      nav_about: "À propos",
-      nav_blog: "Blog",
-      nav_contact: "Contact",
-      login: "Connexion",
-      signup: "Créer un compte",
-      hero_title: "Partenaire de confiance pour la croissance de vos projets.",
-      hero_subtitle: "Des solutions financières sur mesure pour propulser votre entreprise vers le sommet.",
-      card1_title: "Domiciliation",
-      card1_desc: "Siège social et adresse prestigieuse.",
-      card2_title: "Comptabilité",
-      card2_desc: "Tenue de comptes rigoureuse.",
-      card3_title: "Création d’entreprises",
-      card3_desc: "Accompagnement complet.",
-      card4_title: "Gestion Stratégique",
-      card4_desc: "Optimisation de performance."
-    },
-    ar: {
-      banner: "⚠️ تنبيه: الموقع قيد الإنشاء. | Le site est en cours de création.",
-      nav_services: "خدماتنا",
-      nav_about: "من نحن",
-      nav_blog: "المدونة",
-      nav_contact: "اتصل بنا",
-      login: "تسجيل الدخول",
-      signup: "إنشاء حساب",
-      hero_title: "شريككم الموثوق لنمو وتطوير مشاريعكم.",
-      hero_subtitle: "حلول مالية مصممة خصيصاً لدفع شركتكم نحو القمة.",
-      card1_title: "توطين الشركات",
-      card1_desc: "مقر اجتماعي وعنوان تجاري مرموق.",
-      card2_title: "المحاسبة",
-      card2_desc: "مسك دقيق ومنتظم للحسابات.",
-      card3_title: "تأسيس الشركات",
-      card3_desc: "مواكبة شاملة في جميع المراحل.",
-      card4_title: "التدبير الاستراتيجي",
-      card4_desc: "تحسين الأداء وتطوير الأعمال."
-    }
-  };
-
-  const langToggle = document.getElementById('lang-toggle');
-  let currentLang = localStorage.getItem('lang') || 'fr';
-
-  function setLanguage(lang) {
-    currentLang = lang;
-    localStorage.setItem('lang', lang);
-    html.setAttribute('lang', lang);
-    html.setAttribute('dir', lang === 'ar' ? 'rtl' : 'ltr');
-
-    document.querySelectorAll('[data-i18n]').forEach(el => {
-      const key = el.getAttribute('data-i18n');
-      if (translations[lang][key]) {
-        el.textContent = translations[lang][key];
-      }
-    });
-  }
-
-  setLanguage(currentLang);
-
-  langToggle.addEventListener('click', () => {
-    setLanguage(currentLang === 'fr' ? 'ar' : 'fr');
-  });
+​<script>
+const themeToggle = document.getElementById('theme-toggle');
+const themeIcon = document.getElementById('theme-icon');
+const html = document.documentElement;
+​if (localStorage.getItem('theme') === 'dark' || (!('theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+html.classList.add('dark');
+themeIcon.textContent = '☀️';
+}
+​themeToggle.addEventListener('click', () => {
+html.classList.toggle('dark');
+if (html.classList.contains('dark')) {
+localStorage.setItem('theme', 'dark');
+themeIcon.textContent = '☀️';
+} else {
+localStorage.setItem('theme', 'light');
+themeIcon.textContent = '🌙';
+}
+});
+​// Traduction AR / FR
+const translations = {
+fr: {
+banner: "⚠️ ATTENTION : Le site est en cours de création. | موقع قيد الإنشاء.",
+nav_services: "Services",
+nav_about: "À propos",
+nav_blog: "Blog",
+nav_contact: "Contact",
+login: "Connexion",
+signup: "Créer un compte",
+hero_title: "Partenaire de confiance pour la croissance de vos projets.",
+hero_subtitle: "Des solutions financières sur mesure pour propulser votre entreprise vers le sommet.",
+card1_title: "Domiciliation",
+card1_desc: "Siège social et adresse prestigieuse.",
+card2_title: "Comptabilité",
+card2_desc: "Tenue de comptes rigoureuse.",
+card3_title: "Création d’entreprises",
+card3_desc: "Accompagnement complet.",
+card4_title: "Gestion Stratégique",
+card4_desc: "Optimisation de performance."
+},
+ar: {
+banner: "⚠️ تنبيه: الموقع قيد الإنشاء. | Le site est en cours de création.",
+nav_services: "خدماتنا",
+nav_about: "من نحن",
+nav_blog: "المدونة",
+nav_contact: "اتصل بنا",
+login: "تسجيل الدخول",
+signup: "إنشاء حساب",
+hero_title: "شريككم الموثوق لنمو وتطوير مشاريعكم.",
+hero_subtitle: "حلول مالية مصممة خصيصاً لدفع شركتكم نحو القمة.",
+card1_title: "توطين الشركات",
+card1_desc: "مقر اجتماعي وعنوان تجاري مرموق.",
+card2_title: "المحاسبة",
+card2_desc: "مسك دقيق ومنتظم للحسابات.",
+card3_title: "تأسيس الشركات",
+card3_desc: "مواكبة شاملة في جميع المراحل.",
+card4_title: "التدبير الاستراتيجي",
+card4_desc: "تحسين الأداء وتطوير الأعمال."
+}
+};
+​const langToggle = document.getElementById('lang-toggle');
+let currentLang = localStorage.getItem('lang') || 'fr';
+​function setLanguage(lang) {
+currentLang = lang;
+localStorage.setItem('lang', lang);
+html.setAttribute('lang', lang);
+html.setAttribute('dir', lang === 'ar' ? 'rtl' : 'ltr');
+​document.querySelectorAll('[data-i18n]').forEach(el => {
+const key = el.getAttribute('data-i18n');
+if (translations[lang][key]) {
+el.textContent = translations[lang][key];
+}
+});
+}
+​setLanguage(currentLang);
+​langToggle.addEventListener('click', () => {
+setLanguage(currentLang === 'fr' ? 'ar' : 'fr');
+});
 </script>
 </body>
 </html>
